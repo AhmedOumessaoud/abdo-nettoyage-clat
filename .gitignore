@@ -1,0 +1,12 @@
+# Local preparation scripts and input briefs
+/*.py
+/PROMPT.txt
+/Premium Blue and Gold Cleaning Services Flyer*.png
+
+# Machine-specific generation paths and review intermediates
+/assets/images/generated-manifest.json
+/assets/images/generated/*-qa.jpg
+/assets/images/generated/first-preview.webp
+__pycache__/
+.DS_Store
+Thumbs.db

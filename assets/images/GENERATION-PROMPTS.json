@@ -1,0 +1,63 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-11-24",
+  "purpose": "AI-generated illustrations, not real client projects",
+  "prompts": [
+    [
+      "hero",
+      "Portrait hero photograph: a professional Moroccan male window cleaner in navy uniform and blue gloves using a long squeegee on very tall glass windows of a modern cream villa in Marrakech. Turquoise pool and palm trees, brilliant blue clear sky, bright natural daylight. Full person on right, villa and pool left. Photorealistic premium commercial photography, no text, no logo, no watermark."
+    ],
+    [
+      "service-1",
+      "Square premium photorealistic photograph of a Moroccan professional in navy cleaning uniform and blue gloves actively wiping tall villa glass windows with a squeegee. Visible glass reflections, Marrakech palm trees and turquoise pool. Bright clear daylight, believable hands and tools. No text, no logos, no watermark."
+    ],
+    [
+      "service-2",
+      "Square premium photorealistic photograph of a professional in navy uniform actively cleaning the terrace of a beautiful Moroccan cream villa and riad with a mop, turquoise swimming pool, palms and sunny blue sky. Clearly show worker cleaning, inviting bright natural daylight. No text, logo or watermark."
+    ],
+    [
+      "service-3",
+      "Square premium photorealistic photograph of a professional cleaner in navy uniform actively vacuuming a bright elegant apartment living room, white sofa with blue cushions, cream floors, sunlight. Worker and cleaning equipment visible in center, realistic domestic proportions. No text, logo or watermark."
+    ],
+    [
+      "service-4",
+      "Square premium photorealistic photograph of a professional cleaner in navy uniform actively wiping desks in a contemporary office with glass partitions and daylight, immaculate blue and white aesthetic. Person wearing gloves, visible cleaning cloth and supplies. No text, logo or watermark."
+    ],
+    [
+      "service-5",
+      "Square premium photorealistic photograph of a professional in navy uniform actively operating a yellow industrial wet vacuum on dusty cream tile floor after construction in a bright empty modern building. Clearly depict post-construction cleaning, clean safe working environment, daylight. No text, logos, watermark."
+    ],
+    [
+      "service-6",
+      "Square premium photorealistic photograph of a professional cleaner in navy uniform operating a rotary floor polishing machine on pale marble in a modern Marrakech villa. Worker hands holding handle correctly, visible scrubber contacting floor, daylight, realistic reflections. No text, logos, watermark."
+    ],
+    [
+      "service-7",
+      "Square premium photorealistic photograph of a professional in navy uniform actively cleaning tall glass walls of a padel tennis court with a long squeegee. Intense blue court surface, black metal structure, clear brilliant blue sky, Moroccan palm trees. Show worker and tool in action. No text, logos, watermark."
+    ],
+    [
+      "service-8",
+      "Square premium photorealistic photograph of a swimming pool maintenance technician in navy polo actively using a long telescopic pool skimmer net in clear turquoise blue water at a sunny Marrakech villa. Show net partly submerged and hands holding pole correctly, pool dominates lower half, palms behind. No text, logos, watermark."
+    ],
+    [
+      "service-9",
+      "Square premium photorealistic photograph of a gardener in navy work uniform and gloves actively trimming a green hedge with a hedge trimmer in the lush garden of a cream villa in Marrakech. Natural believable action, palms and clear blue sunny sky, safe equipment use. No text, logos, watermark."
+    ],
+    [
+      "service-10",
+      "Square premium photorealistic photograph of a professional pest control technician wearing white full protective coveralls, respirator, goggles and gloves, using a backpack sprayer with a wand to treat baseboards in a bright clean interior. Proper protective equipment, realistic apparatus, no visible chemical clouds. No text, logos, watermark."
+    ],
+    [
+      "padel-wide",
+      "Wide premium photorealistic commercial photograph of blue padel court in Marrakech, a technician in navy uniform actively cleaning the glass court wall with a long squeegee. Black metal structures, clear transparent glass, blue court and bright blue sky, sunny daylight. No text, logos, watermark."
+    ],
+    [
+      "equipment",
+      "Landscape premium photorealistic commercial still life of professional cleaning equipment: dark navy bucket, colorful blue yellow and red spray bottles, folded blue microfiber cloth, brushes and gloves, on pale stone floor in sunny modern villa living room. Neat plausible arrangements, bright fresh daylight. Plain bucket, no text, no invented logo, no watermark."
+    ],
+    [
+      "bottom",
+      "Wide landscape premium photorealistic photograph of Marrakech luxury villa with turquoise pool on right and elegant Moroccan restaurant terrace on left. Cream architecture, palms, blue sky, daylight. One continuous beautiful architectural scene, no collage borders, no text, no logo, no watermark."
+    ]
+  ]
+}

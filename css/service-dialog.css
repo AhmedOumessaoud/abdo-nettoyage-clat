@@ -1,0 +1,62 @@
+/* Compact, fully clickable service tiles and a native accessible detail dialog. */
+.service-card{position:relative}
+.service-open{border:0;border-top:1px solid #bfd4e3;background:none;color:#0769a5;font-size:.8rem;font-weight:750;padding:13px 0 0;min-height:44px}
+.service-open:after{content:'';position:absolute;inset:0;border-radius:inherit;z-index:4}
+.service-open:focus-visible{outline:none}
+.service-card:has(.service-open:focus-visible){outline:3px solid #d7a530;outline-offset:4px}
+body.service-modal-open{overflow:hidden}
+.service-dialog{padding:0;border:1px solid #c8ddeb;border-radius:26px;width:min(720px,calc(100% - 32px));max-width:720px;max-height:90vh;max-height:90dvh;margin:auto;background:#f5fbff;color:#062b4f;overflow:auto;overscroll-behavior:contain;box-shadow:0 24px 90px #00172d70;animation:service-appear .2s ease-out}
+.service-dialog::backdrop{background:#001c37c9;backdrop-filter:blur(6px)}
+.service-dialog-panel{position:relative;isolation:isolate}
+.service-dialog-close{position:sticky;top:12px;float:right;z-index:5;margin:12px 12px -56px 0;width:44px;height:44px;display:grid;place-items:center;border:1px solid #cfdfeb;border-radius:50%;background:#fffffff5;color:#062b4f;box-shadow:0 3px 14px #062b4f30}
+.service-dialog-close svg{width:22px;height:22px}
+.service-dialog-image{display:block;width:100%;height:300px;min-width:0;max-width:none;max-height:none;object-fit:cover;object-position:center}
+.service-dialog-copy{padding:28px 30px 24px}
+.service-dialog-label{display:block;color:#0872b9;font-size:11px;letter-spacing:1.1px;font-weight:750;margin-bottom:12px}
+.service-dialog h2{font-size:30px;letter-spacing:-.7px;line-height:1.15;margin-bottom:15px}
+.service-dialog-description{font-size:16px;line-height:1.6;color:#456177;margin-bottom:20px}
+.service-dialog-details{list-style:none;padding:0;margin:0 0 23px;display:grid;gap:12px}
+.service-dialog-details li{font-size:15px;line-height:1.5;padding-left:25px;position:relative}
+.service-dialog-details li:before{content:'✓';position:absolute;left:0;color:#b98312;font-weight:800}
+.service-dialog-note{font-size:13px;line-height:1.6;color:#567084;background:#e6f3fc;border-radius:13px;padding:14px;margin-bottom:20px}
+.service-dialog-reserve{display:flex;width:100%;min-height:52px;gap:12px;font-size:15px;text-align:center;line-height:1.3;background:linear-gradient(110deg,#18b92b,#0b8920);color:#fff}
+.service-dialog-reserve svg{width:26px;height:26px}
+.service-dialog-illustration{font-size:11px;color:#617b8e;text-align:center;margin:13px 0 0}
+@keyframes service-appear{from{opacity:0;transform:translateY(15px) scale(.98)}to{opacity:1;transform:none}}
+@media(max-width:767px){
+ #services .services-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 12px}
+ #services .service-card{border-radius:21px;background:linear-gradient(145deg,#fff,#edf4fb);box-shadow:0 4px 7px #062b4f25;transition:transform .2s}
+ #services .service-card>img{height:auto;aspect-ratio:1.12;object-fit:cover}
+ #services .service-card .service-icon{width:46px;height:46px;margin-top:-24px;border:2px solid #e3b84e;box-shadow:0 2px 5px #062b4f26}
+ #services .service-icon svg{width:27px;height:27px}
+ #services .service-body{padding:13px 9px 19px;min-height:95px;justify-content:center;flex:1}
+ #services .service-body h3{font-size:clamp(14px,3.8vw,22px);font-weight:750;line-height:1.17;letter-spacing:-.45px;margin:0;min-height:0}
+ #services .service-body p{display:none}
+ #services .service-open{position:static;min-height:0;height:0;width:0;padding:0;border:0;font-size:0;line-height:0}
+ #services .service-card.featured{background:linear-gradient(145deg,#fff8df,#ffe292);border-color:#d7a530}
+ .service-dialog{width:calc(100% - 16px);max-width:none;max-height:calc(100dvh - 20px);border-radius:22px}
+ .service-dialog-image{height:clamp(210px,68vw,340px)}
+ .service-dialog-copy{padding:23px 20px max(22px,env(safe-area-inset-bottom))}
+ .service-dialog h2{font-size:26px}
+ .service-dialog-reserve{position:sticky;bottom:10px;box-shadow:0 5px 20px #087e2733}
+}
+@media(prefers-reduced-motion:reduce){.service-dialog{animation:none}}
+
+/* New full-width triptych contains its own gold wave and diagonal dividers. */
+.flyer-bottom{display:block;border:0;border-radius:0;overflow:hidden;background:#eaf7ff}
+.flyer-bottom img{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:contain}
+
+/* Email and Facebook identity share the final contact column, as in the reference. */
+.contact-info .contact-social{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:9px;border:0;padding:0}
+.contact-social>a,.contact-social .facebook-identity{display:flex;align-items:center;gap:12px;margin:0;font-size:13px;line-height:1.3;color:#062b4f;font-weight:600}
+.contact-social .facebook-mark{width:30px;height:30px;flex-shrink:0}
+@media(max-width:767px){
+ .contact-info{grid-template-columns:1.2fr .8fr 1.4fr;padding:2.1vw 2vw;border-radius:4vw;background:linear-gradient(140deg,#fff,#edf3fa);box-shadow:0 .6vw 1.3vw #062b4f22}
+ .contact-info .contact-social{border:0;gap:1.1vw;padding:0}
+ .contact-social>a,.contact-social .facebook-identity{font-size:2.05vw;line-height:1.2;gap:1.2vw;margin:0;min-width:0}
+ .contact-social>a svg,.contact-social .facebook-mark{width:4.6vw;height:4.6vw;flex-shrink:0}
+ .contact-social span{overflow-wrap:anywhere}
+ .contact-info .contact-location{padding-right:1.4vw;border-right:1px solid #9eb7cb}
+ .contact-info .contact-location p{font-size:2vw;line-height:1.2}
+ .contact-info .contact-location p span{font-size:1.9vw}
+}

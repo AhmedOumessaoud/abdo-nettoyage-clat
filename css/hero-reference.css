@@ -1,0 +1,23 @@
+/* Revised hero composition based on the latest client reference. */
+.hero-badges{display:none}
+@media(max-width:767px){
+ .hero{aspect-ratio:873/746;min-height:0;height:auto;background:#062e51}
+ .hero-photo{inset:0 0 0 38%;width:62%;height:100%;background-position:66% center;background-size:cover;mask-image:none}
+ .hero:before{inset:0;width:100%;height:100%;background:url('../assets/images/hero-reference-curve.svg') center/100% 100% no-repeat;border:0;border-radius:0;box-shadow:none}
+ .hero-logo{left:8.4%;top:2%;width:32%;height:43%;object-fit:contain;clip-path:none;filter:drop-shadow(0 1px 2px #001b3560)}
+ .hero .slogan{display:none}
+ .hero h1{left:4.5%;top:45%;width:64%;margin:0;line-height:1;font-weight:800;text-shadow:0 1px 2px #001f3d30;letter-spacing:-.17vw}
+ .hero-title-intro{font-size:5.55vw;line-height:1.05;letter-spacing:-.18vw}
+ .hero-title-main{font-size:7.65vw;line-height:.97;letter-spacing:-.27vw}
+ .hero h1 em{font-size:7.1vw;line-height:1.04;letter-spacing:-.25vw;color:#fbd057;background:linear-gradient(#ffe48a 20%,#ffd15b 55%,#dba838);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+ .hero h1:after{content:'';display:block;position:absolute;left:3%;top:calc(100% + 1.5vw);width:73%;height:2vw;background:url('../assets/icons/gold-swish.svg') center/100% 100% no-repeat}
+ .hero .hero-description{left:4.6%;top:72.8%;width:51%;font-size:2.67vw;line-height:1.23;letter-spacing:-.04vw;color:#f0f7ff;font-weight:400;margin:0}
+ .hero-badges{display:flex;align-items:stretch;gap:2vw;position:absolute;left:3.6%;right:3.6%;bottom:5.1%;height:7vw;z-index:3}
+ .hero-badges>span{display:flex;align-items:center;justify-content:center;gap:1vw;border:.3vw solid #efc65d;border-radius:10vw;white-space:nowrap;box-shadow:0 .5vw 1vw #00182e40;min-width:0}
+ .hero-service-badge{flex:1.55;background:linear-gradient(#fff,#f2f6fa);color:#062b4f;font-size:2.15vw;font-weight:750;letter-spacing:-.06vw}
+ .hero-city-badge{flex:1;background:linear-gradient(#075386,#062b4f);color:white;font-size:2.15vw;font-weight:750;letter-spacing:-.07vw}
+ .hero-badges svg{width:4.1vw;height:4.1vw;color:#d4a02c;stroke-width:2}
+ .hero-service-badge b{color:#cba241;font-size:2vw}
+ .trust{margin-top:-.2vw;position:relative;z-index:2;width:91%;padding:1.4vw .8vw 1.8vw;border-radius:4.8vw}
+ #services{padding-top:4vw}
+}
