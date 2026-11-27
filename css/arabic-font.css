@@ -1,0 +1,20 @@
+@font-face{font-family:Tajawal;font-style:normal;font-weight:400;font-display:swap;src:url('../assets/fonts/tajawal-400.woff2');}
+@font-face{font-family:Tajawal;font-style:normal;font-weight:500;font-display:swap;src:url('../assets/fonts/tajawal-500.woff2');}
+@font-face{font-family:Tajawal;font-style:normal;font-weight:700;font-display:swap;src:url('../assets/fonts/tajawal-700.woff2');}
+@font-face{font-family:Tajawal;font-style:normal;font-weight:800;font-display:swap;src:url('../assets/fonts/tajawal-800.woff2');}
+html[lang=ar] body,html[lang=ar] button,html[lang=ar] .service-dialog{font-family:Tajawal,Arial,sans-serif}
+.language-picker [data-language=ar]{font-family:Tajawal,Arial,sans-serif;font-weight:500}
+.language-picker{direction:ltr}
+#language-options button{min-height:45px;font-size:15px}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-family:Tajawal,Arial,sans-serif;letter-spacing:0!important;font-weight:800}
+html[lang=ar] p{line-height:1.65}
+@media(max-width:767px){
+ html[lang=ar] .hero h1{top:45%;left:4.5%;width:56%;text-align:right;line-height:1.15}
+ html[lang=ar] .hero-title-intro{font-size:5.1vw;line-height:1.2}
+ html[lang=ar] .hero-title-main{font-size:7.3vw;line-height:1.15}
+ html[lang=ar] .hero h1 em{font-size:6.4vw;line-height:1.2}
+ html[lang=ar] .hero .hero-description{font-size:2.8vw;line-height:1.5;top:73%;width:52%}
+ html[lang=ar] #services .service-body h3{font-size:clamp(16px,4.1vw,23px);line-height:1.4;font-weight:700}
+ html[lang=ar] .section-heading h2{line-height:1.4}
+ html[lang=ar] .hero-service-badge{font-size:2.2vw}
+}
